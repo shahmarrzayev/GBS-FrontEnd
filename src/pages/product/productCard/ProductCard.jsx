@@ -14,7 +14,7 @@ const ProductCard = ({ data, loading, error }) => {
           emptyText="Heç nə tapılmadı"
         >
           <div className="row">
-            {data?.slice(0, 12).map((item) => (
+            {data?.map((item) => (
               <div className="col-lg-4" key={item.id}>
                 <NavLink to={`/product/${item.slug}`}>
                   <div className="productsCard">
